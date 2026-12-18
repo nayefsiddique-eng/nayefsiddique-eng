@@ -1,0 +1,41 @@
+name: Render Monochrome VHS Console GIF
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "terminal/**"
+
+permissions:
+  contents: write
+
+jobs:
+  render-vhs:
+    name: Record Monochrome Console Sequence via Charmbracelet VHS
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Stage monochrome terminal fixtures
+        run: bash terminal/setup_env.sh
+
+      - name: Record VHS tape
+        uses: charmbracelet/vhs-action@0aaf74bab0f8f2acdeb31659800925cce8923073 # v3.0.0
+        with:
+          path: terminal/obsidian-brief.tape
+
+      - name: Commit updated recording
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/terminal-brief.gif
+          if git diff --staged --quiet; then
+            echo "Recording unchanged."
+          else
+            git commit -m "chore(terminal): update monochrome VHS recording [skip ci]"
+            git push
+          fi

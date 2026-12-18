@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="02 — SELECTED ENGINEERING PROJECTS">
+  <title>02 — SELECTED ENGINEERING PROJECTS</title>
+  <rect width="1200" height="56" fill="#050505"/>
+  <line x1="24" y1="10" x2="1176" y2="10" stroke="#171717" stroke-width="1"/>
+  <line x1="24" y1="54" x2="1176" y2="54" stroke="#171717" stroke-width="1"/>
+  <!-- Subtle monochrome gliding indicator along top hairline (10s seamless loop) -->
+  <line x1="24" y1="10" x2="96" y2="10" stroke="#C0C0C0" stroke-width="1.1" stroke-opacity="0.7">
+    <animate attributeName="x1" values="24;1104;24" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="96;1176;96" dur="12s" repeatCount="indefinite"/>
+  </line>
+  <text x="36" y="38" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2.2">02</text>
+  <line x1="88" y1="22" x2="88" y2="44" stroke="#262626" stroke-width="1"/>
+  <text x="108" y="38" fill="#F5F5F5" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3.0">SELECTED ENGINEERING PROJECTS</text>
+  <text x="1164" y="37" text-anchor="end" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.8">EMPIRICAL MONOGRAPHS</text>
+</svg>

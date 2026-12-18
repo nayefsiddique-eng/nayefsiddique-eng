@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-label="Research Focus and Methodological Transparency">
+  <title>Research Focus — Cyber Deception, Post-Quantum IoT Cryptography, Adversarial ML</title>
+  <rect width="1200" height="268" fill="#050505"/>
+  <rect x="24" y="8" width="1152" height="252" fill="#0A0A0A" stroke="#171717" stroke-width="1"/>
+  <line x1="844" y1="8" x2="844" y2="260" stroke="#171717" stroke-width="1"/>
+
+  <!-- Left 3 Research Streams -->
+  <g transform="translate(52, 34)">
+    <text x="0" y="0" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2">STREAM I  ·  EMPIRICAL PROTOTYPE (PUBLIC REPOSITORY)</text>
+    <text x="0" y="22" fill="#F5F5F5" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15" font-weight="600">MIRAGE / PRAETOR — Stateful Reinforcement-Learning Cyber Deception</text>
+    <text x="0" y="42" fill="#C0C0C0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">Contextual Multi-Agent Q-Learning &amp; anomaly ensembles extending attacker dwell time 7.17x on synthetic benchmarks.</text>
+
+    <line x1="0" y1="58" x2="762" y2="58" stroke="#171717"/>
+
+    <text x="0" y="80" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2">STREAM II  ·  ACTIVE UNDERGRADUATE STUDY (DEC 2026–MAR 2027 · PROVISIONAL)</text>
+    <text x="0" y="102" fill="#F5F5F5" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15" font-weight="600">QUANTUM WATCH — Post-Quantum Key Establishment in Constrained IoT</text>
+    <text x="0" y="122" fill="#C0C0C0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">Measuring NIST FIPS 203 ML-KEM vs X25519 &amp; hybrid TLS 1.3 handshake costs. Private pending supervisor review.</text>
+
+    <line x1="0" y1="138" x2="762" y2="138" stroke="#171717"/>
+
+    <text x="0" y="160" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2">STREAM III  ·  LITERATURE-GROUNDED SECURITY EVALUATIONS (PUBLIC REPOSITORIES)</text>
+    <text x="0" y="182" fill="#F5F5F5" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15" font-weight="600">Adversarial LLM Canaries, Voice Deepfake Verification &amp; Seed-Isolated Cyber Ranges</text>
+    <text x="0" y="202" fill="#C0C0C0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">Reproducible implementations grounded in DataSentinel (IEEE S&amp;P 2025), GOTCHA (EuroS&amp;P 2024), and OCSF v1.3.0.</text>
+  </g>
+
+  <!-- Right Chamber: Animated Tri-Orbital Research Convergence Diagram (10s seamless loop) -->
+  <g transform="translate(1010, 126)">
+    <circle r="76" fill="none" stroke="#171717" stroke-width="1"/>
+    <g transform="rotate(0)">
+      <ellipse rx="74" ry="26" fill="none" stroke="#737373" stroke-width="0.8"/>
+      <circle r="2.3" fill="#F5F5F5">
+        <animateMotion dur="10s" repeatCount="indefinite" path="M -74 0 A 74 26 0 1 1 74 0 A 74 26 0 1 1 -74 0"/>
+      </circle>
+    </g>
+    <g transform="rotate(60)">
+      <ellipse rx="74" ry="26" fill="none" stroke="#C0C0C0" stroke-width="0.75" stroke-opacity="0.65"/>
+      <circle r="2.1" fill="#C0C0C0">
+        <animateMotion dur="11s" repeatCount="indefinite" path="M -74 0 A 74 26 0 1 1 74 0 A 74 26 0 1 1 -74 0"/>
+      </circle>
+    </g>
+    <g transform="rotate(120)">
+      <ellipse rx="74" ry="26" fill="none" stroke="#737373" stroke-width="0.75"/>
+    </g>
+    <circle r="3.5" fill="#F5F5F5"/>
+    <text x="0" y="106" text-anchor="middle" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.6">APPLIED RESEARCH</text>
+  </g>
+</svg>

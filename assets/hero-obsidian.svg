@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-label="Mohammed Nayef Siddique — Cybersecurity, Security Engineering, Applied Research">
+  <title>MOHAMMED NAYEF SIDDIQUE — Cybersecurity · Security Engineering · Applied Research</title>
+  <defs>
+    <pattern id="heroGrain" width="56" height="56" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="1" height="1" fill="#F5F5F5" fill-opacity="0.04"/><rect x="19" y="11" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="33" y="4" width="1" height="1" fill="#F5F5F5" fill-opacity="0.045"/><rect x="47" y="17" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="9" y="27" width="1" height="1" fill="#F5F5F5" fill-opacity="0.035"/><rect x="25" y="34" width="1" height="1" fill="#F5F5F5" fill-opacity="0.045"/><rect x="41" y="29" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="52" y="44" width="1" height="1" fill="#F5F5F5" fill-opacity="0.04"/><rect x="14" y="49" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="36" y="53" width="1" height="1" fill="#F5F5F5" fill-opacity="0.035"/><rect x="6" y="41" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="29" y="21" width="1" height="1" fill="#F5F5F5" fill-opacity="0.04"/></pattern>
+    <radialGradient id="atmoLight" cx="78%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#C0C0C0" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#171717" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimStroke" x1="0%" y1="0%" x2="100%" y2="95%">
+      <stop offset="0%" stop-color="#F5F5F5" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#C0C0C0" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#737373" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="silhouetteBody" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#0E0E0E"/>
+      <stop offset="65%" stop-color="#080808"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes gentleFade {
+      0%, 100% { opacity: 0.92; }
+      50% { opacity: 1; }
+    }
+    .title-breath { opacity: 1; animation: gentleFade 9s ease-in-out infinite; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+  </style>
+
+  <!-- Deep Obsidian Canvas & Chiaroscuro Rim Spotlight -->
+  <rect width="1200" height="450" fill="#050505"/>
+  <rect width="1200" height="450" fill="url(#atmoLight)"/>
+
+  <!-- Swiss Architectural Hairline Grid -->
+  <rect x="24" y="24" width="1152" height="402" fill="none" stroke="#171717" stroke-width="1"/>
+  <line x1="24" y1="64" x2="1176" y2="64" stroke="#171717" stroke-width="1"/>
+  <line x1="726" y1="64" x2="726" y2="426" stroke="#171717" stroke-width="1"/>
+  <line x1="24" y1="370" x2="726" y2="370" stroke="#171717" stroke-width="1"/>
+
+  <!-- Precision Corner Crosshairs -->
+  <g stroke="#737373" stroke-width="0.9">
+    <path d="M 24 34 L 24 24 L 34 24"/>
+    <path d="M 1166 24 L 1176 24 L 1176 34"/>
+    <path d="M 24 416 L 24 426 L 34 426"/>
+    <path d="M 1166 426 L 1176 426 L 1176 416"/>
+  </g>
+
+  <!-- Editorial Masthead Bar -->
+  <text x="54" y="49" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.8">OBSIDIAN  //  RESEARCH &amp; SECURITY ENGINEERING MONOGRAPH</text>
+  <text x="1146" y="49" text-anchor="end" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2">EDITION · 2026</text>
+
+  <!-- Right Chamber: Obscured Anonymous Chiaroscuro Silhouette + 3D Wireframe Geometry -->
+  <g>
+    <!-- Sculpted Tailored Coat / High-Collar Anonymous Silhouette with Chiaroscuro Rim Highlight -->
+    <path d="M 814 425 C 822 350, 864 316, 914 302 L 922 282 C 906 266, 900 240, 902 212 C 904 170, 926 144, 954 144 C 982 144, 1004 170, 1006 212 C 1008 240, 1002 266, 986 282 L 994 302 C 1044 316, 1086 350, 1094 425 Z"
+          fill="url(#silhouetteBody)" stroke="url(#rimStroke)" stroke-width="1.25"/>
+    <!-- Subtle Inner Collar Architecture -->
+    <path d="M 914 302 L 954 348 L 994 302" fill="none" stroke="#737373" stroke-width="0.75" stroke-opacity="0.45"/>
+
+    <!-- Obscured Optical Horizon Plane across Visor/Eye Axis -->
+    <rect x="884" y="198" width="140" height="18" fill="#050505" fill-opacity="0.94"/>
+    <line x1="866" y1="207" x2="1042" y2="207" stroke="#C0C0C0" stroke-width="0.8" stroke-opacity="0.55">
+      <animate attributeName="stroke-opacity" values="0.22;0.70;0.22" dur="8s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Slowly Rotating 3D Orthographic Wireframe Sphere (10s seamless loop) -->
+    
+    <g>
+      <circle cx="954" cy="222" r="102.0" fill="none" stroke="#C0C0C0" stroke-width="0.9" stroke-opacity="0.68"/>
+      <ellipse cx="954" cy="133.7" rx="51.0" ry="11.2" fill="none" stroke="#737373" stroke-width="0.65" stroke-opacity="0.45"/><ellipse cx="954" cy="171.0" rx="88.3" ry="19.4" fill="none" stroke="#737373" stroke-width="0.65" stroke-opacity="0.45"/><ellipse cx="954" cy="222.0" rx="102.0" ry="22.4" fill="none" stroke="#737373" stroke-width="0.65" stroke-opacity="0.45"/><ellipse cx="954" cy="273.0" rx="88.3" ry="19.4" fill="none" stroke="#737373" stroke-width="0.65" stroke-opacity="0.45"/><ellipse cx="954" cy="310.3" rx="51.0" ry="11.2" fill="none" stroke="#737373" stroke-width="0.65" stroke-opacity="0.45"/>
+      <ellipse cx="954" cy="222" rx="102.0" ry="102.0" fill="none" stroke="#C0C0C0" stroke-width="0.75" stroke-opacity="0.52"><animate attributeName="rx" values="102.0;1.2;102.0" dur="10.0s" begin="-0.00s" repeatCount="indefinite"/></ellipse><ellipse cx="954" cy="222" rx="102.0" ry="102.0" fill="none" stroke="#C0C0C0" stroke-width="0.75" stroke-opacity="0.52"><animate attributeName="rx" values="102.0;1.2;102.0" dur="10.0s" begin="-1.67s" repeatCount="indefinite"/></ellipse><ellipse cx="954" cy="222" rx="102.0" ry="102.0" fill="none" stroke="#C0C0C0" stroke-width="0.75" stroke-opacity="0.52"><animate attributeName="rx" values="102.0;1.2;102.0" dur="10.0s" begin="-3.33s" repeatCount="indefinite"/></ellipse><ellipse cx="954" cy="222" rx="102.0" ry="102.0" fill="none" stroke="#C0C0C0" stroke-width="0.75" stroke-opacity="0.52"><animate attributeName="rx" values="102.0;1.2;102.0" dur="10.0s" begin="-5.00s" repeatCount="indefinite"/></ellipse><ellipse cx="954" cy="222" rx="102.0" ry="102.0" fill="none" stroke="#C0C0C0" stroke-width="0.75" stroke-opacity="0.52"><animate attributeName="rx" values="102.0;1.2;102.0" dur="10.0s" begin="-6.67s" repeatCount="indefinite"/></ellipse><ellipse cx="954" cy="222" rx="102.0" ry="102.0" fill="none" stroke="#C0C0C0" stroke-width="0.75" stroke-opacity="0.52"><animate attributeName="rx" values="102.0;1.2;102.0" dur="10.0s" begin="-8.33s" repeatCount="indefinite"/></ellipse>
+      
+      <g transform="rotate(-21 954 222)">
+        <ellipse cx="954" cy="222" rx="138.7" ry="36.7" fill="none" stroke="#737373" stroke-width="0.8" stroke-dasharray="3 5"/>
+        <circle r="2.3" fill="#F5F5F5">
+          <animateMotion dur="10.0s" repeatCount="indefinite"
+            path="M 815.3 222 A 138.7 36.7 0 1 1 1092.7 222 A 138.7 36.7 0 1 1 815.3 222"/>
+        </circle>
+      </g>
+    </g>
+
+    <!-- Subtle Horizontal Laser Scanning Plane across Right Chamber (11s seamless loop) -->
+    <line x1="744" y1="120" x2="1158" y2="120" stroke="#F5F5F5" stroke-width="0.55" stroke-opacity="0.26">
+      <animate attributeName="y1" values="104;356;104" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="104;356;104" dur="11s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Monochrome Particle Field -->
+    <circle cx="748" cy="96" r="1.3" fill="#C0C0C0" fill-opacity="0.5"><animate attributeName="cy" values="96;82;96" dur="9.0s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.18;0.72;0.18" dur="9.0s" repeatCount="indefinite"/></circle><circle cx="792" cy="168" r="1.0" fill="#C0C0C0" fill-opacity="0.5"><animate attributeName="cy" values="168;154;168" dur="11.0s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.18;0.72;0.18" dur="11.0s" repeatCount="indefinite"/></circle><circle cx="842" cy="332" r="1.2" fill="#C0C0C0" fill-opacity="0.5"><animate attributeName="cy" values="332;318;332" dur="8.5s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.18;0.72;0.18" dur="8.5s" repeatCount="indefinite"/></circle><circle cx="1078" cy="112" r="1.4" fill="#C0C0C0" fill-opacity="0.5"><animate attributeName="cy" values="112;98;112" dur="10.0s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.18;0.72;0.18" dur="10.0s" repeatCount="indefinite"/></circle><circle cx="1124" cy="248" r="1.1" fill="#C0C0C0" fill-opacity="0.5"><animate attributeName="cy" values="248;234;248" dur="9.5s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.18;0.72;0.18" dur="9.5s" repeatCount="indefinite"/></circle><circle cx="1046" cy="352" r="1.3" fill="#C0C0C0" fill-opacity="0.5"><animate attributeName="cy" values="352;338;352" dur="11.5s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.18;0.72;0.18" dur="11.5s" repeatCount="indefinite"/></circle><circle cx="902" cy="106" r="1.0" fill="#C0C0C0" fill-opacity="0.5"><animate attributeName="cy" values="106;92;106" dur="10.5s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.18;0.72;0.18" dur="10.5s" repeatCount="indefinite"/></circle>
+
+    <!-- Abstract Encrypted Pattern & Axis Metadata -->
+    <text x="752" y="93" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.8">ML-KEM · FIPS 203</text>
+    <rect x="1044" y="84" width="2" height="10" fill="#C0C0C0" fill-opacity="0.55"/><rect x="1049" y="84" width="1" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1053" y="84" width="3" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1059" y="84" width="1" height="10" fill="#C0C0C0" fill-opacity="0.55"/><rect x="1063" y="84" width="2" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1068" y="84" width="1" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1072" y="84" width="1" height="10" fill="#C0C0C0" fill-opacity="0.55"/><rect x="1076" y="84" width="3" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1082" y="84" width="2" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1087" y="84" width="1" height="10" fill="#C0C0C0" fill-opacity="0.55"/><rect x="1091" y="84" width="2" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1096" y="84" width="3" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1102" y="84" width="1" height="10" fill="#C0C0C0" fill-opacity="0.55"/><rect x="1106" y="84" width="1" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1110" y="84" width="2" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1115" y="84" width="1" height="10" fill="#C0C0C0" fill-opacity="0.55"/><rect x="1119" y="84" width="3" height="10" fill="#C0C0C0" fill-opacity="0.25"/><rect x="1125" y="84" width="2" height="10" fill="#C0C0C0" fill-opacity="0.25"/>
+    <text x="752" y="404" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.8">SILENT INTELLIGENCE  //  VERIFIED SYSTEMS</text>
+  </g>
+
+  <!-- Left Chamber: Asymmetric Swiss Editorial Identity -->
+  <g>
+    <text x="54" y="114" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3.0">00  —  IDENTITY</text>
+
+    <g class="title-breath">
+      <text x="52" y="182" fill="#F5F5F5" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="38" font-weight="300" letter-spacing="4.6">MOHAMMED</text>
+      <text x="52" y="234" fill="#F5F5F5" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="3.2">NAYEF SIDDIQUE</text>
+    </g>
+
+    <!-- Animated Precision Silver Hairline -->
+    <line x1="54" y1="262" x2="148" y2="262" stroke="#F5F5F5" stroke-width="1.2">
+      <animate attributeName="x2" values="112;196;112" dur="9s" repeatCount="indefinite"/>
+    </line>
+
+    <text x="54" y="296" fill="#C0C0C0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="2.2">
+      Cybersecurity  ·  Security Engineering  ·  Applied Research
+    </text>
+
+    <text x="54" y="330" fill="#8E8E8E" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" letter-spacing="0.3">
+      Designing stateful cyber-deception architectures, safety-gated cloud &amp; SIEM systems, and post-quantum benchmarks.
+    </text>
+
+    <!-- Bottom Three-Pillar Swiss Index -->
+    <text x="54" y="403" fill="#C0C0C0" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.6">
+      <tspan fill="#8E8E8E">01</tspan> CYBER DECEPTION
+    </text>
+    <text x="272" y="403" fill="#C0C0C0" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.6">
+      <tspan fill="#8E8E8E">02</tspan> CLOUD &amp; SOC SYSTEMS
+    </text>
+    <text x="506" y="403" fill="#C0C0C0" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.6">
+      <tspan fill="#8E8E8E">03</tspan> APPLIED CRYPTOGRAPHY
+    </text>
+  </g>
+
+  <!-- Silver-Halide Film Grain Finish -->
+  <rect width="1200" height="450" fill="url(#heroGrain)" pointer-events="none"/>
+</svg>
