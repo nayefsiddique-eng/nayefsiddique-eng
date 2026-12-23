@@ -37,5 +37,6 @@ jobs:
             echo "Recording unchanged."
           else
             git commit -m "chore(terminal): update monochrome VHS recording [skip ci]"
+            git pull --rebase origin main
             git push
           fi

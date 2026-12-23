@@ -63,5 +63,6 @@ jobs:
             echo "No telemetry changes detected."
           else
             git commit -m "chore(telemetry): update monochrome engineering activity [skip ci]"
+            git pull --rebase origin main
             git push
           fi
