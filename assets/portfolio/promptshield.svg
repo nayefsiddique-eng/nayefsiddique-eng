@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180" role="img" aria-label="PromptShield — LLM application security"><title>PromptShield — LLM application security</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111318"/><stop offset="1" stop-color="#15171C"/></linearGradient></defs>
+<rect x="1" y="1" width="598" height="178" rx="12" fill="url(#bg)" stroke="#30363D" stroke-width="2"/>
+<path d="M25 22H62" stroke="#8392A6" stroke-width="3" stroke-linecap="round"/>
+<text x="25" y="64" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="700" fill="#E8EBF0">PromptShield</text>
+<text x="25" y="99" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#A6ADB8">LLM application security</text>
+<text x="25" y="146" font-family="Consolas,Monaco,monospace" font-size="16" fill="#8392A6">Prompt injection defense</text>
+<path d="M421 24V155" stroke="#30363D"/>
+<g transform="translate(509 85)" stroke="#8392A6" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="-47" y="-34" width="94" height="68" rx="7"/><path d="M-47-18H47M-31-6L-18 6L-31 18M-6 18H20" stroke="#E8EBF0"/><circle cx="-36" cy="-26" r="2" fill="#A6ADB8"/><circle cx="-29" cy="-26" r="2" fill="#A6ADB8"/><circle cx="-22" cy="-26" r="2" fill="#A6ADB8"/></g>
+<path d="M557 148H571M564 141L571 148L564 155" fill="none" stroke="#A6ADB8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180" role="img" aria-label="PhishShield — Browser threat defense"><title>PhishShield — Browser threat defense</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111318"/><stop offset="1" stop-color="#15171C"/></linearGradient></defs>
+<rect x="1" y="1" width="598" height="178" rx="12" fill="url(#bg)" stroke="#30363D" stroke-width="2"/>
+<path d="M25 22H62" stroke="#8392A6" stroke-width="3" stroke-linecap="round"/>
+<text x="25" y="64" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="700" fill="#E8EBF0">PhishShield</text>
+<text x="25" y="99" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#A6ADB8">Browser threat defense</text>
+<text x="25" y="146" font-family="Consolas,Monaco,monospace" font-size="16" fill="#8392A6">Phishing / ML detection</text>
+<path d="M421 24V155" stroke="#30363D"/>
+<g transform="translate(509 85)" stroke="#8392A6" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M0-44L40-31V-2Q38 25 0 45Q-38 25-40-2V-31Z"/><path d="M-19 2L-5 15L21-14" stroke="#E8EBF0" stroke-width="3"/><path d="M-27-24L0-33L27-24" opacity=".5"/></g>
+<path d="M557 148H571M564 141L571 148L564 155" fill="none" stroke="#A6ADB8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
