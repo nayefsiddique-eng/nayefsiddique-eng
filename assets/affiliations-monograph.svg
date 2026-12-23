@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-label="Professional Affiliations and Leadership">
   <title>Professional Affiliations — Chair, IEEE Computer Society Student Branch</title>
-  <rect width="1200" height="184" fill="#050505"/>
-  <rect x="24" y="8" width="1152" height="168" fill="#0A0A0A" stroke="#171717" stroke-width="1"/>
-  <line x1="600" y1="8" x2="600" y2="176" stroke="#171717" stroke-width="1"/>
+  <rect width="1200" height="184" fill="#08090B"/>
+  <rect x="24" y="8" width="1152" height="168" fill="#0D0F13" stroke="#15171C" stroke-width="1"/>
+  <line x1="600" y1="8" x2="600" y2="176" stroke="#15171C" stroke-width="1"/>
 
   <g transform="translate(52, 36)">
-    <text x="0" y="0" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2.2">LEADERSHIP  ·  ACADEMIC &amp; TECHNICAL STEWARDSHIP</text>
-    <text x="0" y="30" fill="#F5F5F5" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="0.5">Chair — IEEE Computer Society Student Branch</text>
-    <text x="0" y="56" fill="#C0C0C0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">Directing technical cybersecurity workshops, engineering assessments,</text>
-    <text x="0" y="74" fill="#C0C0C0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">and student research initiatives in systems and network security.</text>
-    <text x="0" y="106" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4">B.E. COMPUTER SCIENCE &amp; ENGINEERING (IoT)</text>
+    <text x="0" y="0" fill="#8392A6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2.2">LEADERSHIP  ·  ACADEMIC &amp; TECHNICAL STEWARDSHIP</text>
+    <text x="0" y="30" fill="#E8EBF0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="0.5">Chair — IEEE Computer Society Student Branch</text>
+    <text x="0" y="56" fill="#A6ADB8" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">Directing technical cybersecurity workshops, engineering assessments,</text>
+    <text x="0" y="74" fill="#A6ADB8" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">and student research initiatives in systems and network security.</text>
+    <text x="0" y="106" fill="#8392A6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4">B.E. COMPUTER SCIENCE &amp; ENGINEERING (IoT)</text>
   </g>
 
   <g transform="translate(628, 36)">
-    <text x="0" y="0" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2.2">APPLIED EXERCISE ARCHITECTURE  ·  INCIDENT RESPONSE</text>
-    <text x="0" y="30" fill="#F5F5F5" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="0.5">Lead Architect — Operation Blackout Platform</text>
-    <text x="0" y="56" fill="#C0C0C0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">Engineered a live university breach-investigation platform featuring</text>
-    <text x="0" y="74" fill="#C0C0C0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">HMAC-SHA256 HttpOnly organiser authentication and server-side scoring.</text>
-    <text x="0" y="106" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4">PUBLIC REPOSITORY  ·  NAYEFSIDDIQUE-ENG/OPERATION-BLACKOUT</text>
+    <text x="0" y="0" fill="#8392A6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2.2">APPLIED EXERCISE ARCHITECTURE  ·  INCIDENT RESPONSE</text>
+    <text x="0" y="30" fill="#E8EBF0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="0.5">Lead Architect — Operation Blackout Platform</text>
+    <text x="0" y="56" fill="#A6ADB8" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">Engineered a live university breach-investigation platform featuring</text>
+    <text x="0" y="74" fill="#A6ADB8" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.2">HMAC-SHA256 HttpOnly organiser authentication and server-side scoring.</text>
+    <text x="0" y="106" fill="#8392A6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4">PUBLIC REPOSITORY  ·  NAYEFSIDDIQUE-ENG/OPERATION-BLACKOUT</text>
   </g>
 </svg>

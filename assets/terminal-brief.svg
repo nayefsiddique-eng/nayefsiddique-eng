@@ -33,29 +33,29 @@
 
   </style>
 
-  <rect width="1200" height="356" fill="#050505"/>
-  <rect x="24" y="8" width="1152" height="340" fill="#0A0A0A" stroke="#171717" stroke-width="1"/>
-  <line x1="24" y1="44" x2="1176" y2="44" stroke="#171717" stroke-width="1"/>
+  <rect width="1200" height="356" fill="#08090B"/>
+  <rect x="24" y="8" width="1152" height="340" fill="#0D0F13" stroke="#15171C" stroke-width="1"/>
+  <line x1="24" y1="44" x2="1176" y2="44" stroke="#15171C" stroke-width="1"/>
 
   <!-- Pure Monochrome Architectural Window Indicators (Zero RGB) -->
-  <rect x="44" y="22" width="7" height="7" fill="none" stroke="#737373" stroke-width="1"/>
-  <rect x="58" y="22" width="7" height="7" fill="none" stroke="#737373" stroke-width="1"/>
-  <rect x="72" y="22" width="7" height="7" fill="#C0C0C0"/>
-  <text x="600" y="30" text-anchor="middle" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="2.0">CONSOLE  //  NAYEF-SIDDIQUE-ENG</text>
-  <text x="1154" y="30" text-anchor="end" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.5">READ-ONLY BRIEF</text>
+  <rect x="44" y="22" width="7" height="7" fill="none" stroke="#63748A" stroke-width="1"/>
+  <rect x="58" y="22" width="7" height="7" fill="none" stroke="#63748A" stroke-width="1"/>
+  <rect x="72" y="22" width="7" height="7" fill="#A6ADB8"/>
+  <text x="600" y="30" text-anchor="middle" fill="#8392A6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="2.0">CONSOLE  //  NAYEF-SIDDIQUE-ENG</text>
+  <text x="1154" y="30" text-anchor="end" fill="#8392A6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.5">READ-ONLY BRIEF</text>
 
   <g>
-    <text x="52" y="82" class="m1" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#8E8E8E">$</tspan> <tspan fill="#F5F5F5">identity --profile</tspan></text>
-    <text x="52" y="106" class="m2" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#C0C0C0">Mohammed Nayef Siddique</tspan>  <tspan fill="#8E8E8E">·  B.E. Computer Science &amp; Engineering (IoT)  ·  Chair, IEEE-CS Student Branch</tspan></text>
-    <text x="52" y="142" class="m3" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#8E8E8E">$</tspan> <tspan fill="#F5F5F5">domains --active</tspan></text>
-    <text x="52" y="166" class="m4" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#C0C0C0">Adaptive Cyber Deception (CMARL)  ·  Cloud &amp; SIEM Detection (MITRE ATT&amp;CK / OCSF)  ·  AI &amp; Voice Security  ·  Post-Quantum KEM</tspan></text>
-    <text x="52" y="202" class="m5" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#8E8E8E">$</tspan> <tspan fill="#F5F5F5">verify --empirical-ledger</tspan></text>
-    <text x="52" y="226" class="m6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#F5F5F5">PRAETOR</tspan><tspan fill="#8E8E8E"> ............ </tspan><tspan fill="#C0C0C0">122.83s mean attacker dwell (7.17x static baseline)  ·  68.35 intel points</tspan></text>
-    <text x="52" y="248" class="m7" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#F5F5F5">CLOUDSENTINEL</tspan><tspan fill="#8E8E8E"> ...... </tspan><tspan fill="#C0C0C0">17 AWS rules across 5 services  ·  3-tier safety gate  ·  72/72 pytest</tspan></text>
-    <text x="52" y="270" class="m8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#F5F5F5">CYBER RANGE</tspan><tspan fill="#8E8E8E"> ........ </tspan><tspan fill="#C0C0C0">36 assets across 6 enclaves  ·  0.915 micro-F1  ·  0.0057% false-positive rate</tspan></text>
-    <text x="52" y="292" class="m9" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#F5F5F5">VOXGUARD / PQC</tspan><tspan fill="#8E8E8E"> ..... </tspan><tspan fill="#C0C0C0">0.9310 degraded ROC-AUC (ASVspoof 2019)  ·  NIST FIPS 203 ML-KEM study</tspan></text>
+    <text x="52" y="82" class="m1" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#8392A6">$</tspan> <tspan fill="#E8EBF0">identity --profile</tspan></text>
+    <text x="52" y="106" class="m2" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#A6ADB8">Mohammed Nayef Siddique</tspan>  <tspan fill="#8392A6">·  B.E. Computer Science &amp; Engineering (IoT)  ·  Chair, IEEE-CS Student Branch</tspan></text>
+    <text x="52" y="142" class="m3" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#8392A6">$</tspan> <tspan fill="#E8EBF0">domains --active</tspan></text>
+    <text x="52" y="166" class="m4" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#A6ADB8">Adaptive Cyber Deception (CMARL)  ·  Cloud &amp; SIEM Detection (MITRE ATT&amp;CK / OCSF)  ·  AI &amp; Voice Security  ·  Post-Quantum KEM</tspan></text>
+    <text x="52" y="202" class="m5" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#8392A6">$</tspan> <tspan fill="#E8EBF0">verify --empirical-ledger</tspan></text>
+    <text x="52" y="226" class="m6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#E8EBF0">PRAETOR</tspan><tspan fill="#8392A6"> ............ </tspan><tspan fill="#A6ADB8">122.83s mean attacker dwell (7.17x static baseline)  ·  68.35 intel points</tspan></text>
+    <text x="52" y="248" class="m7" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#E8EBF0">CLOUDSENTINEL</tspan><tspan fill="#8392A6"> ...... </tspan><tspan fill="#A6ADB8">17 AWS rules across 5 services  ·  3-tier safety gate  ·  72/72 pytest</tspan></text>
+    <text x="52" y="270" class="m8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#E8EBF0">CYBER RANGE</tspan><tspan fill="#8392A6"> ........ </tspan><tspan fill="#A6ADB8">36 assets across 6 enclaves  ·  0.915 micro-F1  ·  0.0057% false-positive rate</tspan></text>
+    <text x="52" y="292" class="m9" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5"><tspan fill="#E8EBF0">VOXGUARD / PQC</tspan><tspan fill="#8392A6"> ..... </tspan><tspan fill="#A6ADB8">0.9310 degraded ROC-AUC (ASVspoof 2019)  ·  NIST FIPS 203 ML-KEM study</tspan></text>
     <text x="52" y="324" class="m_end" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
-      <tspan fill="#8E8E8E">$</tspan> <tspan fill="#F5F5F5" class="m_cur">&#9646;</tspan>
+      <tspan fill="#8392A6">$</tspan> <tspan fill="#E8EBF0" class="m_cur">&#9646;</tspan>
     </text>
   </g>
 </svg>

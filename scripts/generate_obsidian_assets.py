@@ -34,16 +34,16 @@ GENERATED_DIR = ASSETS_DIR / "generated"
 for directory in (ASSETS_DIR, PROJECTS_DIR, SECTIONS_DIR, CONTACT_DIR, GENERATED_DIR):
     directory.mkdir(parents=True, exist_ok=True)
 
-# Strict Monochrome Palette
-OBSIDIAN = "#050505"
-SURFACE = "#0A0A0A"
-ELEVATED = "#0F0F0F"
-GRAPHITE = "#171717"
-RULE_MID = "#262626"
-STEEL = "#737373"
-STEEL_LIGHT = "#8E8E8E"
-SILVER = "#C0C0C0"
-PLATINUM = "#F5F5F5"
+# OBSIDIAN INTELLIGENCE Palette
+OBSIDIAN = "#08090B"
+SURFACE = "#0D0F13"
+ELEVATED = "#111318"
+GRAPHITE = "#15171C"
+RULE_MID = "#232832"
+STEEL = "#63748A"
+STEEL_LIGHT = "#8392A6"
+SILVER = "#A6ADB8"
+PLATINUM = "#E8EBF0"
 
 SANS = "'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif"
 MONO = "'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace"
@@ -221,7 +221,13 @@ def build_hero_svg() -> str:
       <animate attributeName="stroke-opacity" values="0.22;0.70;0.22" dur="8s" repeatCount="indefinite"/>
     </line>
 
-    <!-- Slowly Rotating 3D Orthographic Wireframe Sphere (10s seamless loop) -->
+    <!-- Subtle Radar Scanning Arc & Orthographic 3D Wireframe Sphere -->
+    <g>
+      <circle cx="954" cy="222" r="126" fill="none" stroke="{GRAPHITE}" stroke-width="0.9" stroke-dasharray="2 6"/>
+      <path d="M 954 222 L 954 96 A 126 126 0 0 1 1062 158 Z" fill="{STEEL}" fill-opacity="0.09">
+        <animateTransform attributeName="transform" type="rotate" from="0 954 222" to="360 954 222" dur="12s" repeatCount="indefinite"/>
+      </path>
+    </g>
     {wireframe_sphere(954, 222, 102, 10.0, orbit=True)}
 
     <!-- Subtle Horizontal Laser Scanning Plane across Right Chamber (11s seamless loop) -->

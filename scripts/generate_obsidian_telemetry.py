@@ -28,14 +28,14 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 GENERATED_DIR = REPO_ROOT / "assets" / "generated"
 GENERATED_DIR.mkdir(parents=True, exist_ok=True)
 
-OBSIDIAN = "#050505"
-SURFACE = "#0A0A0A"
-GRAPHITE = "#171717"
-RULE_MID = "#262626"
-STEEL = "#737373"
-STEEL_LIGHT = "#8E8E8E"
-SILVER = "#C0C0C0"
-PLATINUM = "#F5F5F5"
+OBSIDIAN = "#08090B"
+SURFACE = "#0D0F13"
+GRAPHITE = "#15171C"
+RULE_MID = "#232832"
+STEEL = "#63748A"
+STEEL_LIGHT = "#8392A6"
+SILVER = "#A6ADB8"
+PLATINUM = "#E8EBF0"
 
 SANS = "'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif"
 MONO = "'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace"

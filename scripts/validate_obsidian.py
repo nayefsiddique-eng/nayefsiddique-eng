@@ -63,12 +63,17 @@ def main() -> int:
         if "@import" in raw.lower() or "javascript:" in raw.lower():
             errors.append(f"{rel}: Forbidden @import or javascript: URI")
 
-        # Strict Achromatic Check: every #RRGGBB color must have R == G == B
+        # Obsidian Intelligence Palette Check: allow achromatic R==G==B or approved muted slate/blue-grey tokens
+        ALLOWED_SLATE = {
+            "08090B", "0D0F13", "111318", "15171C", "232832",
+            "63748A", "8392A6", "A6ADB8", "E8EBF0", "1F2328",
+            "30363D", "0D1117", "2A313D", "4A5568", "94A3B8",
+        }
         for hex_match in HEX_COLOR_RE.finditer(raw):
             hx = hex_match.group(1).upper()
             r_h, g_h, b_h = hx[0:2], hx[2:4], hx[4:6]
-            if not (r_h == g_h == b_h):
-                errors.append(f"{rel}: Non-monochrome RGB color #{hx} detected (violates strict monochrome rule)")
+            if not (r_h == g_h == b_h) and hx not in ALLOWED_SLATE:
+                errors.append(f"{rel}: Unapproved color #{hx} detected (violates Obsidian Intelligence palette)")
 
         if EMOJI_RE.search(raw):
             errors.append(f"{rel}: Emoji character detected inside SVG")

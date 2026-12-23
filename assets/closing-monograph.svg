@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 136" width="1200" height="136" role="img" aria-label="Mohammed Nayef Siddique — Obsidian Silent Intelligence Monograph Footer">
   <title>Mohammed Nayef Siddique — Cybersecurity · Security Engineering · Applied Research</title>
   <defs>
-    <pattern id="footGrain" width="56" height="56" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="1" height="1" fill="#F5F5F5" fill-opacity="0.04"/><rect x="19" y="11" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="33" y="4" width="1" height="1" fill="#F5F5F5" fill-opacity="0.045"/><rect x="47" y="17" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="9" y="27" width="1" height="1" fill="#F5F5F5" fill-opacity="0.035"/><rect x="25" y="34" width="1" height="1" fill="#F5F5F5" fill-opacity="0.045"/><rect x="41" y="29" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="52" y="44" width="1" height="1" fill="#F5F5F5" fill-opacity="0.04"/><rect x="14" y="49" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="36" y="53" width="1" height="1" fill="#F5F5F5" fill-opacity="0.035"/><rect x="6" y="41" width="1" height="1" fill="#F5F5F5" fill-opacity="0.03"/><rect x="29" y="21" width="1" height="1" fill="#F5F5F5" fill-opacity="0.04"/></pattern>
+    <pattern id="footGrain" width="56" height="56" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="1" height="1" fill="#E8EBF0" fill-opacity="0.04"/><rect x="19" y="11" width="1" height="1" fill="#E8EBF0" fill-opacity="0.03"/><rect x="33" y="4" width="1" height="1" fill="#E8EBF0" fill-opacity="0.045"/><rect x="47" y="17" width="1" height="1" fill="#E8EBF0" fill-opacity="0.03"/><rect x="9" y="27" width="1" height="1" fill="#E8EBF0" fill-opacity="0.035"/><rect x="25" y="34" width="1" height="1" fill="#E8EBF0" fill-opacity="0.045"/><rect x="41" y="29" width="1" height="1" fill="#E8EBF0" fill-opacity="0.03"/><rect x="52" y="44" width="1" height="1" fill="#E8EBF0" fill-opacity="0.04"/><rect x="14" y="49" width="1" height="1" fill="#E8EBF0" fill-opacity="0.03"/><rect x="36" y="53" width="1" height="1" fill="#E8EBF0" fill-opacity="0.035"/><rect x="6" y="41" width="1" height="1" fill="#E8EBF0" fill-opacity="0.03"/><rect x="29" y="21" width="1" height="1" fill="#E8EBF0" fill-opacity="0.04"/></pattern>
   </defs>
-  <rect width="1200" height="136" fill="#050505"/>
-  <rect x="24" y="8" width="1152" height="120" fill="none" stroke="#171717" stroke-width="1"/>
-  <line x1="180" y1="36" x2="1020" y2="36" stroke="#171717" stroke-width="1"/>
-  <circle r="2" fill="#F5F5F5">
+  <rect width="1200" height="136" fill="#08090B"/>
+  <rect x="24" y="8" width="1152" height="120" fill="none" stroke="#15171C" stroke-width="1"/>
+  <line x1="180" y1="36" x2="1020" y2="36" stroke="#15171C" stroke-width="1"/>
+  <circle r="2" fill="#E8EBF0">
     <animateMotion dur="11s" repeatCount="indefinite" path="M 180 36 L 1020 36 L 180 36"/>
   </circle>
 
-  <text x="600" y="72" text-anchor="middle" fill="#F5F5F5" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="4.2">
+  <text x="600" y="72" text-anchor="middle" fill="#E8EBF0" font-family="'Inter', 'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="4.2">
     MOHAMMED NAYEF SIDDIQUE
   </text>
-  <text x="600" y="98" text-anchor="middle" fill="#8E8E8E" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2.0">
+  <text x="600" y="98" text-anchor="middle" fill="#8392A6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="2.0">
     VERIFIED EMPIRICAL PORTFOLIO  ·  OPEN TO RESEARCH LABORATORIES &amp; SECURITY ENGINEERING TEAMS
   </text>
   <rect width="1200" height="136" fill="url(#footGrain)" pointer-events="none"/>
